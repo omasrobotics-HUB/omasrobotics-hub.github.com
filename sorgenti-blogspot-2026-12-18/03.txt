@@ -1,0 +1,89 @@
+<!--
+Titolo: Robot cartesiano in produzione: i passaggi chiave prima dell'avviamento
+URL invariata: https://unitalineari.blogspot.com/2020/07/quali-sono-i-passaggi-chiave-per.html
+Foto: assets/pallettizzatore-cartesiano-due-assi-baie.jpg
+Alt: Pallettizzatore cartesiano a due assi sopra le baie pallet in magazzino, pronto per l'avviamento in produzione
+Formato Blogger: /s1600/ width 640 height 288
+Immagine in evidenza: stessa foto
+-->
+
+<p>Un robot cartesiano non entra in produzione il giorno in cui arriva in stabilimento. Ci entra molto prima, quando qualcuno decide che cosa deve fare, con quali prodotti, in quanto spazio e con quali responsabilità divise tra chi fornisce la macchina e chi la dovrà far funzionare ogni giorno. L'avviamento, quello vero, è solo l'ultimo tratto di un percorso fatto di scelte che, se vengono rimandate, tornano fuori tutte insieme proprio quando la linea dovrebbe partire.</p>
+
+<p>Chi ha seguito qualche installazione lo sa: i problemi raramente nascono dal robot in sé. Nascono da un prodotto che nel frattempo è cambiato, da un pallet diverso da quello dichiarato, da un segnale che nessuno aveva previsto tra la macchina a monte e la cella, da un operatore che scopre all'ultimo momento come si gestisce un cambio formato. Per questo conviene ragionare per cancelli decisionali: ogni fase si chiude con una domanda precisa e con un documento che la chiude davvero, non con una riunione in cui «ci siamo capiti».</p>
+
+<div style="text-align: center;">
+<img src="FOTO-DA-CARICARE" alt="Pallettizzatore cartesiano a due assi sopra le baie pallet in magazzino, pronto per l'avviamento in produzione" width="640" height="288" />
+<div style="font-size: 0.9em; color: #555;">Pallettizzatore cartesiano a due assi sopra le baie pallet in magazzino, pronto per l'avviamento in produzione.</div>
+</div>
+
+<h2>Primo cancello: capire il processo prima della macchina</h2>
+
+<p>Tutto comincia dall'analisi del processo, e qui la tentazione di saltare subito alla soluzione è forte. Qualcuno ha visto una cella simile in un altro stabilimento, qualcuno ha già in mente una configurazione, qualcuno vorrebbe partire dagli ingombri. Ma un robot cartesiano, cioè una macchina che si muove lungo assi lineari ortogonali come ricorda anche la voce su <a href="https://it.wikipedia.org/wiki/Robot_a_coordinate_cartesiane">robot a coordinate cartesiane</a>, fa bene una cosa precisa: spostare un carico da un punto a un altro seguendo traiettorie prevedibili. Se i punti, i carichi e i ritmi non sono chiari, la macchina sarà dimensionata su ipotesi.</p>
+
+<p>In questa fase servono i dati veri: quali colli, con quali pesi e dimensioni, in quali varianti, con quale cadenza di picco e non solo media, con quali pallet e con quale qualità del pallet in ingresso. Serve sapere chi alimenta la cella, chi preleva il pallet pieno, cosa succede quando la linea a valle si ferma e quanto tempo la cella deve reggere da sola prima di bloccare tutto. Sono domande banali solo in apparenza. La risposta cambia la corsa degli assi, il tipo di presa, il numero di baie e perfino la logica di accumulo.</p>
+
+<p>Il documento che chiude questo cancello è una specifica di processo condivisa e firmata: prodotti, cadenze, formati, eccezioni note. Se un formato arriverà «tra qualche mese», va scritto lì, perché progettare per un futuro vago costa, mentre ignorarlo del tutto costa di più dopo. Chi vuole approfondire il ragionamento tecnico può partire da <a href="https://assilineari.it/robot-cartesiano/">come si dimensiona un robot cartesiano prima di metterlo in linea</a>, dove il dimensionamento viene trattato partendo proprio da carico, corsa e ciclo.</p>
+
+<h2>Secondo cancello: dal concept al layout che si può verificare</h2>
+
+<p>Chiusa l'analisi, si passa al concept: quanti assi, quale architettura, dove sta il robot rispetto a nastri, baie e passaggi. È il momento in cui il <strong>layout della cella</strong> smette di essere uno schizzo e diventa un disegno quotato, con gli ingombri reali, le zone di manutenzione, gli accessi per l'operatore e le vie di fuga. Un layout che non lascia spazio per sostituire un componente o per recuperare un collo caduto è un layout che funzionerà solo finché tutto va bene.</p>
+
+<p>Qui la simulazione, anche semplice, vale più di molte discussioni. Verificare le traiettorie, i tempi di percorrenza e i punti di possibile collisione prima di tagliare il primo profilo evita sorprese costose. Il <strong>tempo ciclo</strong> va calcolato sul caso peggiore ragionevole, non sul collo più leggero con la traiettoria più corta: è quel numero, confrontato con la cadenza richiesta, a dire se la configurazione regge o se serve ripensare presa, sequenza o numero di baie.</p>
+
+<p>Un errore frequente è congelare il layout senza aver parlato con chi gestisce lo stabilimento: carrelli che passano, porte che si aprono, colonne che sul disegno sembrano lontane e in realtà cadono proprio dove serviva il passaggio. Il layout si chiude con una revisione congiunta sul posto, metro alla mano, e con un disegno approvato che diventa il riferimento per tutti i passaggi successivi.</p>
+
+<h2>Terzo cancello: sicurezza e interfacce, le due cose che non si improvvisano</h2>
+
+<p>La sicurezza non è un capitolo da aggiungere alla fine, quando la cella è già disegnata. La <strong>valutazione dei rischi</strong> deve accompagnare il progetto fin dal concept: quali zone sono accessibili, con quali protezioni, con quali modalità di intervento per l'operatore e per la manutenzione, cosa succede in caso di arresto di emergenza e come si riparte senza creare situazioni pericolose. Se queste risposte arrivano tardi, quasi sempre costringono a modificare protezioni, accessi e talvolta l'intero layout.</p>
+
+<p>Lo stesso vale per le interfacce con il resto della linea. Il robot dialoga con un PLC, riceve consensi, scambia segnali con macchine a monte e a valle, deve sapere quando un pallet è presente, quando una baia è libera, quando la linea chiede di fermarsi. L'elenco dei segnali, con significato, direzione e comportamento in caso di anomalia, è un documento a tutti gli effetti: se resta nella testa di due tecnici che si sono parlati al telefono, alla prima integrazione salterà fuori il segnale mancante.</p>
+
+<p>Vale la pena decidere presto anche chi fa cosa: chi programma il PLC di linea, chi quello della cella, chi fornisce i quadri, chi si occupa della rete e delle eventuali interfacce verso il sistema di supervisione. Le zone grigie tra fornitore e cliente sono il posto dove gli avviamenti si arenano, perché ogni parte è convinta che quel pezzo spettasse all'altra. Metterlo per iscritto sembra burocrazia, in realtà è la forma più economica di assicurazione sul calendario.</p>
+
+<h2>Quarto cancello: FAT, installazione e SAT senza scorciatoie</h2>
+
+<p>Prima che la macchina lasci l'officina del costruttore, il collaudo in fabbrica, il FAT, serve a verificare che la cella faccia quello che la specifica prometteva: cicli completi con i prodotti reali o con simulacri fedeli, cambi formato, gestione degli allarmi, ripartenze dopo un fermo. Arrivare al FAT con i colli veri, compresi quelli «scomodi», è una di quelle accortezze che sembrano eccessive finché non salvano una settimana in stabilimento.</p>
+
+<p>L'installazione poi ha le sue regole: fondazioni o pavimentazione adeguata, alimentazioni predisposte, spazio per scarico e movimentazione, un piano per i giorni in cui la linea esistente dovrà fermarsi. Chi programma l'installazione senza aver verificato accessi e quote in anticipo scopre i problemi con il camion già in cortile. Anche qui, un sopralluogo documentato chiude il cancello meglio di dieci telefonate.</p>
+
+<p>Il SAT, il collaudo in sito, chiude il percorso tecnico: la cella gira con la linea vera, ai ritmi veri, con gli operatori veri. È il momento in cui si misura la prestazione effettiva e si registrano le deviazioni rispetto a quanto concordato, distinguendo tra problemi della macchina, del processo a monte e dell'organizzazione intorno. Un SAT fatto di corsa, con la produzione che preme per partire, lascia code di piccoli difetti che poi nessuno ha più tempo di chiudere.</p>
+
+<h2>I cancelli in una tabella</h2>
+
+<p>Per tenere il percorso sotto controllo, aiuta riassumere ogni cancello con la domanda che deve ricevere risposta e il documento che la certifica. Se un documento manca, il cancello è aperto, anche se la fase successiva è già partita.</p>
+
+<table>
+<thead>
+<tr><th>Cancello</th><th>Domanda che lo chiude</th><th>Documento</th></tr>
+</thead>
+<tbody>
+<tr><td>Analisi del processo</td><td>Prodotti, cadenze e formati sono quelli reali, eccezioni incluse?</td><td>Specifica di processo firmata</td></tr>
+<tr><td>Concept</td><td>L'architettura scelta regge carico, corsa e cadenza di picco?</td><td>Relazione di concept con calcoli di ciclo</td></tr>
+<tr><td>Layout e simulazione</td><td>Ingombri, accessi e traiettorie sono verificati sul posto?</td><td>Disegno di layout approvato</td></tr>
+<tr><td>Sicurezza</td><td>Zone accessibili, protezioni e ripartenze sono definite?</td><td>Valutazione dei rischi e piano delle protezioni</td></tr>
+<tr><td>Interfacce PLC</td><td>Ogni segnale ha significato, direzione e comportamento in anomalia?</td><td>Elenco segnali e matrice delle responsabilità</td></tr>
+<tr><td>FAT</td><td>La cella completa i cicli con i prodotti reali, allarmi inclusi?</td><td>Verbale di collaudo in fabbrica</td></tr>
+<tr><td>Installazione</td><td>Accessi, quote e alimentazioni sono pronti prima dell'arrivo?</td><td>Piano di installazione con sopralluogo documentato</td></tr>
+<tr><td>SAT</td><td>La prestazione in linea corrisponde a quanto concordato?</td><td>Verbale di collaudo in sito con deviazioni registrate</td></tr>
+<tr><td>Formazione</td><td>Operatori e manutenzione sanno gestire fermi e cambi formato?</td><td>Registro di formazione e manuali consegnati</td></tr>
+<tr><td>Ramp-up</td><td>La cadenza cresce in modo controllato fino al regime?</td><td>Piano di salita produttiva con misure giornaliere</td></tr>
+</tbody>
+</table>
+
+<h2>Gli errori che fanno slittare l'avviamento</h2>
+
+<p>Guardando indietro a molti avviamenti difficili, gli errori si ripetono con una certa regolarità. Il primo è partire dalla macchina invece che dal processo: si sceglie una configurazione perché «è quella che usano tutti», poi si scopre che il prodotto ha una presa particolare o che il pallet in ingresso è di qualità variabile. Il secondo è trattare i formati futuri come un dettaglio: se un nuovo collo arriverà entro l'anno, la presa e le baie devono saperlo adesso.</p>
+
+<p>Il terzo errore riguarda i tempi dichiarati. Una cadenza media non descrive una linea: contano i picchi, i microfermi a monte, il tempo per sostituire un pallet pieno, la gestione del collo rifiutato. Chi dimensiona sulla media scopre in SAT che la cella è sempre in affanno proprio quando la produzione spinge. Il quarto è sottovalutare le interfacce: segnali mancanti, consensi ambigui, responsabilità non assegnate tra chi integra e chi fornisce.</p>
+
+<p>C'è poi l'errore organizzativo, forse il più sottovalutato: pensare che la formazione sia un pomeriggio di spiegazioni a macchina già partita. Gli operatori devono sapere come si comporta la cella quando qualcosa va storto, perché è in quei momenti che si decide se il fermo dura due minuti o mezz'ora. Lo stesso vale per la manutenzione, che deve conoscere punti di accesso, ricambi critici e procedure di ripartenza prima che la linea dipenda dalla cella.</p>
+
+<p>Infine, l'errore di calendario: comprimere FAT e SAT perché la produzione ha fretta. Ogni giorno risparmiato sul collaudo tende a ripagarsi, con gli interessi, nelle settimane successive, quando intervenire significa fermare una linea già in regime. La <strong>messa in servizio</strong> fatta bene è quella in cui le sorprese sono già successe in officina, davanti a chi può correggerle senza pressione.</p>
+
+<h2>Formazione e ramp-up: l'ultimo tratto, quello che si vede</h2>
+
+<p>Superato il SAT, resta la salita produttiva. Il ramp-up sensato procede per gradi: prima i formati più frequenti, poi le varianti, con misure giornaliere di cadenza effettiva, fermi e cause. È in questa fase che emergono i dettagli fini, una sequenza di deposito da ottimizzare, un sensore da riposizionare, una procedura operatore da semplificare. Registrarli e chiuderli uno a uno trasforma una cella «che funziona» in una cella che rende.</p>
+
+<p>Su questo blog abbiamo già raccontato altri aspetti del lavoro con gli assi lineari in produzione: per esempio come gestire <a href="https://unitalineari.blogspot.com/2026/11/due-assi-in-parallelo-lallineamento-che.html">due assi in parallelo e l'allineamento che decide la precisione</a> nel tempo, e più in generale il tema della <a href="https://unitalineari.blogspot.com/2020/07/linearlead-pallettizzazione-robotizzata.html">pallettizzazione robotizzata con robot cartesiani</a> come scelta di fine linea. Sono tasselli dello stesso ragionamento: la meccanica conta, ma conta altrettanto il percorso con cui la si porta in produzione.</p>
+
+<p>Alla fine, i passaggi chiave prima dell'avviamento non sono un elenco da spuntare in fretta. Sono cancelli che, se attraversati nell'ordine e chiusi con un documento, trasformano l'avviamento in una formalità quasi noiosa. Ed è esattamente così che dovrebbe essere: in produzione, la noia dell'avviamento è la miglior notizia possibile.</p>
