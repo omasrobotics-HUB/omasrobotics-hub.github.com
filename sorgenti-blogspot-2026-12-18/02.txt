@@ -1,0 +1,168 @@
+<!--
+Titolo: Robot cartesiano a portale: due assi in parallelo, allineamento e guide che durano
+URL invariata: https://unitalineari.blogspot.com/2026/11/due-assi-in-parallelo-lallineamento-che.html
+Foto: assets/guide-lineari-robot-cartesiano-cremagliera.jpg
+Alt: Dettaglio di guida lineare a ricircolo di sfere e cremagliera su asse di robot cartesiano a portale
+Blogger: segmento src /s1600/, width 640, height 479
+Immagine in evidenza: stessa foto
+-->
+<p>Un portale che si muove bene non si riconosce solo dalla velocità. Si riconosce dal rumore, o meglio dall'assenza di rumore: niente cigolii a metà corsa, niente vibrazioni quando il ponte rallenta, niente usura strana su un lato solo. Quando due assi lavorano in parallelo per spostare lo stesso ponte, la geometria conta quanto il motore. Anzi, spesso conta di più, perché un motore più grande può mascherare un problema meccanico per qualche mese, ma alla lunga quel problema presenta il conto in forma di guide consumate, pattini segnati e precisione che si perde poco alla volta.</p>
+
+<p>Chi progetta <a href="https://it.wikipedia.org/wiki/Robot_a_coordinate_cartesiane">robot a coordinate cartesiane</a> lo sa bene: la struttura a portale è semplice da capire e molto pratica in fine linea, però chiede rigore nella costruzione. Due assi longitudinali, un ponte trasversale che li collega, un asse verticale che sale e scende sul ponte. Sulla carta è tutto lineare. In officina, invece, bastano pochi decimi fuori posto — e qui parliamo in termini generici, perché le tolleranze vere dipendono da taglia, corsa e applicazione — per trasformare un movimento fluido in una continua lotta interna tra i componenti.</p>
+
+<h2>Perché due assi in parallelo, e perché l'allineamento decide la durata</h2>
+
+<p>Il portale nasce per coprire aree di lavoro larghe senza occupare il pavimento al centro. Con due assi longitudinali ai lati, il ponte può attraversare un nastro, una rulliera o una zona di deposito pallet, e il carico viene distribuito su due appoggi invece che su uno solo. È la configurazione classica del pallettizzatore cartesiano: stabile, leggibile, facile da integrare con protezioni e accessori.</p>
+
+<p>Il rovescio della medaglia è che i due assi devono raccontare la stessa storia geometrica. Se uno dei due è leggermente inclinato, se le due rotaie non sono alla stessa altezza, se la distanza tra loro cambia lungo la corsa, il ponte viene costretto a deformarsi o a forzare sui pattini a ogni spostamento. Il sistema non si ferma subito, ed è proprio questo il problema: continua a lavorare, ma lavora male. Consuma energia, scalda, si usura in modo asimmetrico. E quando finalmente ci si accorge del difetto, spesso le superfici di scorrimento hanno già pagato.</p>
+
+<p>Per questo, quando si valuta <a href="https://assilineari.it/robot-cartesiano/">un portale cartesiano con due assi gemelli allineati in officina</a>, la domanda giusta non è soltanto quanto carico solleva o quanti cicli fa al minuto. La domanda giusta è come viene garantita la geometria: su quale superficie poggiano gli assi, con quale procedura vengono messi in parallelo, e con quali controlli si verifica che restino tali dopo il trasporto e l'installazione in sito.</p>
+
+<figure>
+<img src="FOTO-DA-CARICARE" alt="Dettaglio di guida lineare a ricircolo di sfere e cremagliera su asse di robot cartesiano a portale" width="640" height="479" />
+<figcaption>Dettaglio di guida lineare a ricircolo di sfere e cremagliera su asse di robot cartesiano a portale.</figcaption>
+</figure>
+
+<h2>Asse master e asse gemello: chi comanda la geometria</h2>
+
+<p>Nella pratica costruttiva, uno dei due assi longitudinali fa da riferimento. È l'<strong>asse master</strong>: la sua rotaia viene posizionata, livellata e fissata per prima, e tutto il resto si misura rispetto a lei. L'altro asse, il gemello, viene portato in posizione inseguendo quella referenza lungo tutta la corsa, non solo alle estremità. Sembra un dettaglio da officina, ma è il cuore del metodo.</p>
+
+<p>Se invece si fissano entrambi gli assi in modo indipendente, ognuno "a occhio" rispetto al pavimento o alla struttura, si ottengono due assi singolarmente dritti che però non sono paralleli tra loro. Il ponte, collegandoli, diventa il giudice: a ogni posizione lungo la corsa, la distanza e l'altezza relativa tra le due rotaie gli impongono una posizione. Se quella posizione cambia metro dopo metro, il ponte deve assorbire la differenza flettendosi, oppure scaricarla sui pattini sotto forma di carico laterale.</p>
+
+<p>Detto in modo semplice: il master detta la linea, il gemello la segue. E la verifica non si fa in due punti, si fa lungo l'intera corsa, perché un asse può essere perfetto agli estremi e presentare una pancia, un avvallamento o una deviazione proprio nella zona centrale, che poi è quasi sempre la zona dove la macchina lavora di più.</p>
+
+<h2>Parallelismo laterale e in altezza: due errori diversi</h2>
+
+<p>Quando si parla di <strong>parallelismo</strong> tra due assi, in realtà si parla di due condizioni distinte, e conviene tenerle separate perché producono sintomi diversi e chiedono correzioni diverse.</p>
+
+<h3>Parallelismo laterale, cioè la distanza che non deve cambiare</h3>
+
+<p>È la condizione più intuitiva: la distanza tra le due rotaie deve restare costante dall'inizio alla fine della corsa. Se gli assi convergono o divergono, il ponte viene stretto o allargato mentre avanza. I pattini, che sono progettati per scorrere lungo la rotaia e sopportare carichi in direzioni definite, si trovano a ricevere spinte laterali continue. Il risultato tipico è un movimento che si indurisce in alcune zone della corsa, un consumo più marcato su un fianco delle piste di scorrimento e, nei casi peggiori, rumorosità che cambia con la posizione.</p>
+
+<h3>Parallelismo in altezza, cioè le due rotaie sullo stesso piano</h3>
+
+<p>La seconda condizione è meno visibile ma altrettanto importante: le due rotaie devono trovarsi alla stessa altezza e sullo stesso piano lungo tutta la corsa. Se un lato è più alto dell'altro, o se l'altezza relativa varia avanzando, il ponte si inclina e si torce. L'asse verticale, montato sul ponte, non resta più perfettamente verticale: la pinza arriva sul carico con un piccolo errore di inclinazione che cresce con l'altezza di lavoro. Sul pallet, quell'errore si traduce in colli appoggiati storti, strati che si spostano, e in generale in una precisione di deposito che peggiora proprio quando il pallet diventa alto.</p>
+
+<p>Le due condizioni vanno verificate entrambe, con strumenti adeguati alla taglia della macchina: comparatori, livelli di precisione, sistemi laser, a seconda dei casi. Lo strumento conta meno del metodo. Conta che la misura sia ripetibile, che venga fatta a macchina in condizioni reali e che il risultato venga registrato, così da poterlo confrontare in futuro se qualcosa cambia.</p>
+
+<h2>La planarità della superficie di appoggio viene prima di tutto</h2>
+
+<p>Prima ancora delle rotaie, c'è la superficie su cui le rotaie poggiano. Le <strong>guide lineari</strong> moderne sono componenti precisi, ma non fanno miracoli: se la superficie di appoggio è ondulata, la rotaia la segue. Stringere i bulloni su una base non piana significa piegare la rotaia, e una rotaia piegata trasmette la sua deformazione ai pattini, che la sentono come una variazione continua del precarico lungo la corsa.</p>
+
+<p>Per questo le superfici di montaggio vanno preparate: lavorate, spianate o comunque verificate, con eventuali spessoramenti controllati dove serve. È un lavoro che non si vede nella foto finale della macchina, ma si sente ogni giorno nel funzionamento. Un appoggio ben fatto riduce le forze parassite, rende il movimento uniforme e allunga la vita dei componenti di scorrimento, compresi quelli a <strong>ricircolo di sfere</strong>, che lavorano bene quando il carico si distribuisce in modo regolare tra gli elementi volventi e soffrono quando una parte delle sfere viene caricata molto più delle altre.</p>
+
+<p>Vale la pena dirlo chiaro: la planarità non è un vezzo da metrologi. È la premessa perché tutto il resto — parallelismo, scorrevolezza, durata — possa esistere. Chi salta questo passaggio e poi insegue i sintomi a valle sta curando l'effetto, non la causa. Sul tema più generale della scelta dei componenti, può essere utile rileggere anche <a href="https://unitalineari.blogspot.com/2020/07/quali-sono-i-passaggi-chiave-per.html">quali sono i passaggi chiave per scegliere e dimensionare un sistema lineare</a>, perché geometria e dimensionamento si decidono insieme, non uno dopo l'altro.</p>
+
+<h2>I sintomi di un disallineamento: cosa guardare e cosa ascoltare</h2>
+
+<p>Un portale disallineato raramente si dichiara con un guasto netto. Più spesso manda segnali deboli, che però si ripetono con una regolarità sospetta. Imparare a leggerli presto significa intervenire quando basta una registrazione, invece di aspettare la sostituzione dei componenti.</p>
+
+<ul>
+<li>Movimento più duro o più rumoroso in una zona precisa della corsa, sempre la stessa.</li>
+<li>Usura asimmetrica: un pattino, un lato o una rotaia consumati più degli altri.</li>
+<li>Vibrazioni o piccole oscillazioni del ponte in accelerazione o in frenata.</li>
+<li>Precisione di deposito che varia con la posizione lungo gli assi longitudinali.</li>
+<li>Consumo elettrico o temperatura dei motori più alti del previsto a parità di ciclo.</li>
+<li>Allentamento ricorrente di bulloni o elementi di fissaggio in punti specifici della struttura.</li>
+</ul>
+
+<p>Nessuno di questi segnali, da solo, prova il disallineamento. Ma quando due o tre compaiono insieme, e soprattutto quando dipendono dalla posizione del ponte, la geometria diventa la prima sospettata. La tabella qui sotto aiuta a collegare sintomo, causa probabile e verifica da fare, prima di smontare qualsiasi cosa.</p>
+
+<table>
+<thead>
+<tr>
+<th>Sintomo</th>
+<th>Causa probabile</th>
+<th>Verifica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Indurimento in una zona della corsa</td>
+<td>Distanza tra gli assi non costante o base non piana in quel tratto</td>
+<td>Misura della distanza tra le rotaie in più punti lungo la corsa</td>
+</tr>
+<tr>
+<td>Usura marcata su un solo lato</td>
+<td>Carico laterale continuo da convergenza o divergenza degli assi</td>
+<td>Controllo del parallelismo laterale e ispezione delle piste dei pattini</td>
+</tr>
+<tr>
+<td>Depositi inclinati sul pallet alto</td>
+<td>Rotaie non sullo stesso piano, ponte che si torce</td>
+<td>Verifica dell'altezza relativa delle rotaie lungo la corsa</td>
+</tr>
+<tr>
+<td>Rumore che cambia con la posizione</td>
+<td>Precarico variabile per rotaia deformata dalla base</td>
+<td>Controllo di planarità dell'appoggio e serraggio dei fissaggi</td>
+</tr>
+<tr>
+<td>Vibrazioni in accelerazione</td>
+<td>Forze parassite e giochi indotti da geometria non corretta</td>
+<td>Prova di scorrimento lento a vuoto, osservando ponte e pattini</td>
+</tr>
+<tr>
+<td>Bulloni che si allentano sempre negli stessi punti</td>
+<td>Micro-movimenti della struttura sotto carico ciclico</td>
+<td>Verifica coppie di serraggio e stabilità del basamento</td>
+</tr>
+</tbody>
+</table>
+
+<p>La regola pratica è semplice: prima si misura, poi si corregge. Smontare e rimontare senza una mappa delle misure rischia di spostare il problema da un punto all'altro della corsa, dando l'illusione di averlo risolto.</p>
+
+<h2>Checklist di collaudo in officina</h2>
+
+<p>Il collaudo dell'allineamento comincia in officina, dove la macchina viene assemblata in condizioni controllate. È il momento migliore per ottenere una geometria pulita, perché si lavora con calma, con gli strumenti giusti e senza la pressione della linea ferma. Una checklist ragionata potrebbe essere questa:</p>
+
+<ul>
+<li>Verifica della planarità delle superfici di appoggio prima del montaggio delle rotaie.</li>
+<li>Posizionamento e fissaggio dell'asse di riferimento, con controllo di rettilineità e livello.</li>
+<li>Avvicinamento dell'asse gemello e misura della distanza tra le rotaie in più punti della corsa.</li>
+<li>Controllo dell'altezza relativa tra le due rotaie lungo l'intera corsa.</li>
+<li>Serraggio progressivo dei fissaggi, alternando i punti, per non introdurre deformazioni.</li>
+<li>Prova di scorrimento lento del ponte a vuoto, da un estremo all'altro, ascoltando e osservando.</li>
+<li>Prova con carico rappresentativo, verificando fluidità, rumorosità e precisione di posizionamento.</li>
+<li>Registrazione delle misure finali, da conservare come riferimento per l'installazione.</li>
+</ul>
+
+<p>L'ultimo punto è quello che viene saltato più spesso, ed è un peccato. Senza le misure di officina, in sito non si sa se una deviazione è nata durante il trasporto, durante il montaggio o se era già presente. Con le misure in mano, invece, il confronto è immediato e la correzione mirata.</p>
+
+<h2>Checklist in sito: dopo il trasporto, la geometria va riverificata</h2>
+
+<p>Anche la macchina meglio allineata in officina arriva in sito dopo un viaggio, uno scarico, un posizionamento e un ancoraggio al pavimento. Ognuno di questi passaggi può introdurre piccole variazioni. Il pavimento, poi, non è mai la superficie ideale dei disegni: ha pendenze, avvallamenti e zone più o meno rigide. Per questo l'allineamento va riverificato dopo l'installazione, non dato per scontato.</p>
+
+<ul>
+<li>Controllo del livello e della stabilità del basamento o della struttura di sostegno.</li>
+<li>Ripetizione delle misure di distanza e altezza relativa tra le rotaie, confronto con i valori di officina.</li>
+<li>Verifica dei serraggi dopo le prime ore di funzionamento, quando gli assestamenti si sono manifestati.</li>
+<li>Prova di ciclo completo a vuoto e a carico, osservando le zone di corsa più utilizzate.</li>
+<li>Controllo della precisione di deposito in più posizioni dell'area di lavoro, non in un punto solo.</li>
+<li>Annotazione delle eventuali correzioni apportate, con data e valori misurati.</li>
+</ul>
+
+<p>È un lavoro di poche ore che ripaga per anni. Tra l'altro, è anche uno dei motivi per cui la struttura cartesiana resta così competitiva in fine linea rispetto a soluzioni più complesse: la sua geometria è trasparente, misurabile e correggibile con strumenti ordinari, senza dover riprogrammare nulla. Un confronto più ampio su questo punto si trova in <a href="https://unitalineari.blogspot.com/2026/11/umanoidi-vs-robot-cartesiani-in.html">umanoidi e robot cartesiani a confronto nelle applicazioni industriali</a>, dove la semplicità meccanica del cartesiano emerge come un vantaggio pratico, non solo economico.</p>
+
+<h2>Manutenzione: l'allineamento non è un evento, è uno stato</h2>
+
+<p>Una volta ottenuto, l'allineamento va mantenuto. Lubrificazione regolare secondo le indicazioni del costruttore, pulizia delle rotaie dalla polvere e dai residui di processo, controllo periodico dei serraggi e ascolto della macchina durante il ciclo: sono gesti semplici che intercettano le derive prima che diventino usura. Se l'ambiente è polveroso — e in fine linea lo è quasi sempre — la protezione delle superfici di scorrimento merita la stessa attenzione riservata ai componenti meccanici.</p>
+
+<p>In fondo, la storia dei due assi in parallelo è la storia di molte macchine ben riuscite: niente di spettacolare, solo geometria rispettata dall'inizio alla fine. Il ponte scorre, i pattini durano, i depositi restano precisi. E la manutenzione torna a essere quello che dovrebbe essere, cioè ordinaria.</p>
+
+<h2>Domande frequenti</h2>
+
+<h3>Perché un portale con due assi si usura più da un lato che dall'altro?</h3>
+<p>Di solito perché i due assi non sono perfettamente paralleli o non si trovano sullo stesso piano. Il ponte, collegandoli, scarica la differenza geometrica sui pattini di un lato, che lavorano con carichi laterali continui e si consumano più in fretta. La verifica parte dalla misura della distanza e dell'altezza relativa tra le rotaie lungo tutta la corsa.</p>
+
+<h3>L'allineamento fatto in officina basta, o va rifatto in sito?</h3>
+<p>Va riverificato in sito. Trasporto, posizionamento e ancoraggio al pavimento possono introdurre piccole variazioni, e il pavimento reale non è mai perfettamente piano. Confrontare le misure in sito con quelle registrate in officina permette di capire subito se e dove la geometria è cambiata.</p>
+
+<h3>Quali strumenti servono per controllare il parallelismo tra i due assi?</h3>
+<p>Dipende da taglia e corsa della macchina: comparatori, livelli di precisione e sistemi laser sono le soluzioni più comuni. Più dello strumento conta il metodo: misure in più punti lungo la corsa, ripetibili e registrate, sia per la distanza tra le rotaie sia per la loro altezza relativa.</p>
+
+<h3>Un disallineamento può ridurre la precisione di deposito sul pallet?</h3>
+<p>Sì. Se le rotaie non sono sullo stesso piano, il ponte si inclina e l'asse verticale perde la verticalità. L'errore cresce con l'altezza di lavoro, quindi si nota soprattutto sugli strati alti del pallet, con colli appoggiati in modo meno preciso.</p>
+
+<h3>Ogni quanto va controllato l'allineamento di un portale cartesiano?</h3>
+<p>Non esiste un intervallo unico valido per tutte le macchine: dipende da cicli, ambiente e carichi. In pratica conviene legare il controllo alle manutenzioni programmate e intervenire fuori programma quando compaiono segnali come rumore dipendente dalla posizione, usura asimmetrica o precisione che varia lungo la corsa.</p>
