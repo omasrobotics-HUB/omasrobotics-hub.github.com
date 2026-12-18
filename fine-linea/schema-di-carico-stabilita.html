@@ -1,67 +1,95 @@
 <!DOCTYPE html>
-<!--
-NOTA TECNICA — NON PUBBLICARE COME TESTO (commento di lavoro)
-Harvest SERP (query: «schema di carico pallettizzazione stabilità»; «mosaico di pallettizzazione incastro strati sbalzo overhang pallet»).
-Termini integrati nel testo: schema di carico / mosaico di pallettizzazione, incastro tra strati, impilamento a colonna, sbalzo (overhang) oltre il filo pallet, resistenza a compressione del cartone concentrata in angoli e spigoli (>70%), perdite misurate (strati sfalsati ≈ −33%, sbalzo ≈ −30/40%, incastro fino a −50% di compressione in cambio di stabilità laterale), schema a girandola (pinwheel), resto geometrico, europallet 1200×800, superficie coperta dallo strato, interfalda, film estensibile e forza di contenimento, cantonali, umidità del cartone.
-FOTO: Gripper-di-pallettizzazione-multi-funzione.jpg — alt: «Pinza di pallettizzazione multifunzione su robot cartesiano: la testa di presa deposita i colli strato per strato, componendo lo schema di carico sul pallet» (foto libera in questo giro: ultimo utilizzo Tumblr PBN #27, giro 06/11/2026; scartata Pinza-di-pallettizzazione-robot.jpg per marchi di terzi leggibili, riservata alle sole proprietà branded).
-SETTLE: nessun link a target esterni; 1 camuffamento Wikipedia IT (Pallet) + 1 cross-link interno alla pagina sorella sui colli di bottiglia.
--->
 <html lang="it">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lo schema di carico è geometria: incastro, sbalzo e strati che tengono</title>
-<meta name="description" content="Lo schema di carico di un pallet è un problema di geometria prima che di software: incastro tra strati, sbalzo oltre il filo pallet e suo costo in stabilità, allineamento delle colonne, ruolo di film estensibile e interfalda.">
+<title>Pallettizzatore cartesiano: schema di pallettizzazione stabile tra incastro, sbalzo e film</title>
+<meta name="description" content="Schema di pallettizzazione del pallettizzatore cartesiano: colonna o incastro tra strati, sbalzo oltre il filo pallet, superficie coperta, interfalda e film estensibile. Checklist di verifica prima del collaudo.">
 <link rel="canonical" href="https://omasrobotics-hub.github.io/fine-linea/schema-di-carico-stabilita.html">
+<meta property="og:title" content="Pallettizzatore cartesiano: schema di pallettizzazione stabile">
+<meta property="og:description" content="Incastro tra strati, sbalzo, superficie coperta e film: come si giudica uno schema di carico prima che il pallet esca dalla linea.">
+<meta property="og:image" content="https://omasrobotics-hub.github.io/fine-linea/pallettizzatore-cartesiano-schema-pallettizzazione.jpg">
 <style>
   body { font-family: Georgia, 'Times New Roman', serif; line-height: 1.65; color: #222; max-width: 720px; margin: 0 auto; padding: 24px 18px 48px; background: #fdfdfa; }
   h1 { font-size: 1.75em; line-height: 1.25; margin-bottom: 0.4em; }
   h2 { font-size: 1.25em; margin-top: 1.6em; }
   .data { color: #777; font-size: 0.9em; margin-bottom: 1.8em; }
   a { color: #1a5fb4; }
-  blockquote { border-left: 3px solid #ccc; margin: 1.2em 0; padding: 0.2em 0 0.2em 1em; color: #444; }
+  img { max-width: 100%; height: auto; }
+  figcaption { color: #555; font-size: 0.9em; margin-top: 0.4em; }
+  table { border-collapse: collapse; width: 100%; margin: 1.2em 0; font-size: 0.95em; }
+  th, td { border: 1px solid #ccc; padding: 0.5em 0.6em; text-align: left; vertical-align: top; }
+  th { background: #f0efe8; }
 </style>
 </head>
 <body>
 
-<h1>Lo schema di carico è geometria: incastro, sbalzo e strati che tengono</h1>
-<p class="data">Appunti di automazione &middot; novembre 2026</p>
+<h1>Pallettizzatore cartesiano: schema di pallettizzazione stabile tra incastro, sbalzo e film</h1>
+<p class="data">Appunti di automazione &middot; aggiornato dicembre 2026</p>
 
-<p>Il render era perfetto. Sullo schermo del software lo schema veniva fuori pulito, simmetrico, da stamparlo e appenderlo. Poi il pallet vero è uscito dalla linea e alla prima curva del magazzino si è aperto come un mazzo di carte: due strati scivolati di tre centimetri, un angolo in fuori, l'operatore che ferma tutto. Non era colpa del robot: era colpa dello schema, bello in due dimensioni e sbagliato in tre.</p>
+<p>Il render era perfetto. Sullo schermo lo schema veniva fuori pulito, simmetrico, da stamparlo e appenderlo. Poi il pallet vero è uscito dalla linea e alla prima curva del magazzino si è aperto come un mazzo di carte: due strati scivolati, un angolo in fuori, l'operatore che ferma tutto. Non era colpa del robot cartesiano. Era colpa dello schema, bello in due dimensioni e sbagliato in tre.</p>
 
-<p>Perché lo schema di carico — il mosaico con cui i colli riempiono uno strato di pallet — non è un disegno: è un problema di geometria con l'attrito, i pesi e le curve in mezzo. Devi tassellare un rettangolo fisso — i 1.200 per 800 millimetri dell'europallet — con rettangoli che quasi mai lo dividono pari, e il risultato deve restare in piedi per chilometri di corsie e frenate. Ogni schema è un compromesso tra tre esigenze che si mordono: quanti colli entrano, quanto il carico regge a compressione, quanto resta stabile quando si muove. Migliori una, peggiori una delle altre. Sempre.</p>
+<p>Lo <strong>schema di pallettizzazione</strong> è la disposizione dei colli su ogni strato e il rapporto tra uno strato e quello sotto: orientamento, rotazione, sfalsamento dei giunti. Decide tre cose insieme, e non si possono massimizzare tutte: quanti colli entrano in uno strato, quanta <strong>resistenza a compressione</strong> conserva il cartone, quanta <strong>stabilità del carico</strong> resta quando il pallet si muove, frena e gira. Ogni schema è un compromesso tra queste tre esigenze. Chi lo sceglie guardando solo il numero di colli per strato sta ottimizzando la voce sbagliata.</p>
 
-<img src="Gripper-di-pallettizzazione-multi-funzione.jpg" alt="Pinza di pallettizzazione multifunzione su robot cartesiano: la testa di presa deposita i colli strato per strato, componendo lo schema di carico sul pallet">
+<figure>
+<img src="pallettizzatore-cartesiano-schema-pallettizzazione.jpg" alt="Pallettizzatore cartesiano a portale: la struttura che compone lo schema di pallettizzazione strato per strato sul pallet">
+<figcaption>Il portale compone lo strato un collo alla volta: lo schema decide se quel lavoro resta in piedi fuori dalla linea.</figcaption>
+</figure>
 
-<h2>Colonna o incastro: il patto tra resistenza e stabilità</h2>
+<h2>Colonna o incastro tra strati: il patto tra resistenza e stabilità</h2>
 
-<p>A colonna: ogni collo esattamente sopra quello dello strato sotto, spigolo su spigolo, strato dopo strato identico. Funziona perché un cartone il carico lo porta negli angoli e nelle pareti verticali — più del 70% della resistenza a compressione sta lì — e con gli spigoli allineati il peso viaggia dritto fino al piano del pallet: è la configurazione che porta di più, quella delle altezze e dei pesi maggiori.</p>
+<p>A colonna, ogni collo sta esattamente sopra quello dello strato sotto, spigolo su spigolo. Il cartone porta il carico soprattutto negli angoli e nelle pareti verticali, quindi con gli spigoli allineati il peso viaggia dritto fino al piano del pallet: è la configurazione con la massima resistenza a compressione, quella per carichi alti, pesanti e stoccaggi lunghi. Il prezzo è noto: le colonne non si parlano tra loro. Lateralmente il carico è un insieme di torri indipendenti, e senza contenimento cominciano a camminare in curva.</p>
 
-<p>Il prezzo della colonna è che le torri non si parlano: lateralmente il carico è un insieme di colonne indipendenti, e basta una curva presa allegra perché quelle alte comincino a camminare. L'incastro nasce per questo: strati alternati ruotati di 90 gradi, ogni collo a ponte sulla giunzione tra i due sotto, come i mattoni di un muro. Il carico diventa un blocco unico e le spinte laterali si scaricano sull'insieme. In curva e in frenata vince l'incastro.</p>
+<p>L'<strong>incastro tra strati</strong> rovescia il patto: strati alternati ruotati, ogni collo a ponte sulla giunzione tra i due sotto, come i mattoni di un muro. Il carico diventa un blocco unico e le spinte laterali si scaricano sull'insieme. In cambio, i colli poggiano in parte sui pannelli di quelli sotto invece che sugli spigoli, e la resistenza a compressione cala in modo sensibile. Non è un difetto dello schema: è il suo prezzo, da pagare quando il viaggio lo richiede.</p>
 
-<p>Ma il conto torna dall'altra parte: nell'incastro i colli poggiano sui pannelli di quelli sotto, non sugli spigoli, e la resistenza a compressione cala — le misure che circolano parlano di perdite fino al 40–50% rispetto alla colonna, e anche solo sfalsare gli allineamenti costa circa un terzo della portata. La scelta, quindi, non è estetica: colli pesanti, carico alto e viaggio breve vogliono la colonna, col film a tenere insieme le torri; colli leggeri e viaggio lungo vogliono l'incastro. Il trucco che nessuno dice è che lo schema si sceglie dal viaggio, non dalla schermata del software: la stessa merce vuole due schemi diversi se va a due scaffali di distanza o se fa trecento chilometri di camion.</p>
+<table>
+<tr><th>Schema</th><th>Resistenza a compressione</th><th>Stabilità laterale</th><th>Quando conviene</th></tr>
+<tr><td>Colonna</td><td>Massima, spigoli allineati</td><td>Bassa senza film o interfalda</td><td>Carichi alti e pesanti, stoccaggio lungo, viaggio breve</td></tr>
+<tr><td>Incastro</td><td>Ridotta, appoggi sui pannelli</td><td>Alta, strati agganciati</td><td>Colli leggeri o rigidi, molte movimentazioni, viaggio lungo</td></tr>
+<tr><td>Girandola</td><td>Ridotta</td><td>Alta sul perimetro</td><td>Colli che non dividono pari l'impronta del pallet</td></tr>
+<tr><td>Misto</td><td>Variabile</td><td>Media-alta</td><td>Massimizzare i colli per strato con misure scomode</td></tr>
+</table>
 
-<h2>Lo sbalzo: pochi centimetri che costano un terzo della resistenza</h2>
+<p>La riga che manca in quasi tutte le tabelle è il viaggio. Lo stesso collo, sullo stesso europallet, vuole due schemi diversi se il pallet va a due scaffali di distanza o se fa trecento chilometri di camion con due trasbordi. Lo schema si sceglie dal percorso del carico, non dalla schermata del software.</p>
 
-<p>Il peccato capitale è lo sbalzo: il collo che sporge oltre il filo del pallet. Un collo in overhang perde l'appoggio del piano sotto di sé: la porzione di fondo a sbalzo non scarica il peso sul pallet, si schiaccia sotto gli strati che ha sopra. I numeri sono brutali: uno sbalzo anche modesto può togliere il 30% e oltre della resistenza a compressione, ed è il punto da cui il carico comincia ad aprirsi: il primo strato che cede trascina l'allineamento di tutti quelli sopra.</p>
+<h2>Sbalzo oltre il filo pallet: pochi centimetri, conto salato</h2>
 
-<p>L'errore tipico nasce da un conto concluso male: forzando lo schema fuori misura entrano due colli in più per strato — venti colli in più a pallet, su dieci strati, un'efficienza da mostrare in riunione. E un carico che arriva inclinato di tre gradi in cima, quando va bene; che si apre alla seconda movimentazione, quando va come al solito. Quei venti colli li ho visti pagare con gli interessi, in resi e rilavorazioni. La regola che uso: il filo del pallet è un confine, non un suggerimento. Qualche millimetro di tolleranza consapevole è un conto; centimetri per far entrare un collo in più sono un altro.</p>
+<p>Il peccato capitale è lo <strong>sbalzo oltre il filo pallet</strong>: il collo che sporge fuori dall'impronta. La porzione a sbalzo non scarica il peso sul piano, si schiaccia sotto gli strati superiori ed è il punto da cui il carico comincia ad aprirsi. Il primo strato che cede trascina l'allineamento di tutti quelli sopra, e il film estensibile, tirato su un carico già inclinato, tiene insieme una geometria sbagliata solo per i primi metri di corsia.</p>
 
-<p>E quando un carico si apre in magazzino, il fermo non è mai solo suo: diventa il collo di bottiglia vero della linea, quello che non compare in nessuna mappa — come dicevo in <a href="/fine-linea/colli-di-bottiglia-fine-linea.html">la mappa dei tre colli di bottiglia del fine linea</a>. La geometria sbagliata di uno strato si paga in minuti di tutta la fabbrica.</p>
+<p>L'errore nasce quasi sempre da un conto concluso male: forzando lo schema fuori misura entrano due colli in più per strato, venti a pallet su dieci strati, un'efficienza da mostrare in riunione. Quei venti colli si pagano in resi, rilavorazioni e fermi in magazzino. La regola che uso in collaudo è semplice: il filo del pallet è un confine, non un suggerimento. Qualche millimetro di tolleranza consapevole, dichiarata e provata sul campo, è un conto. Centimetri per far entrare un collo in più sono un altro.</p>
 
-<h2>Il resto geometrico: quando il collo non divide il pallet</h2>
+<p>E quando un carico si apre in corsia, il fermo non è mai solo suo: diventa il collo di bottiglia vero della linea, come racconto in <a href="/fine-linea/colli-di-bottiglia-fine-linea.html">la mappa dei tre colli di bottiglia del fine linea</a>. La geometria sbagliata di uno strato si paga in minuti di tutta la fabbrica.</p>
 
-<p>C'è un conto che non torna quasi mai: la divisione tra l'impronta del pallet e quella del collo. Un 400 per 300 sull'europallet si incastra pulito, senza avanzare niente. Un 500 per 320 lascia una striscia morta che nessun giro di colli nello stesso verso riempie. Quel resto deve andare da qualche parte, e le strade sono tre: il vuoto interno (schema a girandola, colli ruotati attorno al centro e un piccolo quadrato vuoto in mezzo — un buco ordinato invece di uno sbalzo disordinato), lo schema misto (colli in due versi nello stesso strato, a chiudere la superficie), o la via pigra: spingere tutto fuori misura e accettare lo sbalzo, di cui abbiamo già detto il costo.</p>
+<h2>Superficie coperta e resto geometrico</h2>
 
-<p>La differenza non è accademica: sullo stesso europallet, uno schema dritto pigro copre poco più del 60% della superficie dello strato, uno schema misto ben cercato supera il 90% — a parità di merce, un terzo di pallet in meno da movimentare e stoccare. Ogni collo ruotato cambia il lavoro della macchina: orientamento in presa, rotazione in volo, tempi di ciclo. Lo schema si decide insieme al robot e alla pinza, non dopo averli comprati: uno schema che chiede una rotazione che la testa non fa è solo un altro render da appendere.</p>
+<p>C'è un conto che non torna quasi mai: la divisione tra l'impronta del pallet e quella del collo. Un collo che divide pari l'europallet si incastra pulito, senza avanzare niente. Gli altri lasciano una striscia morta che nessun giro di colli nello stesso verso riempie. Quel resto deve andare da qualche parte: vuoto interno ordinato con lo schema a girandola, schema misto con colli in due versi nello stesso strato, oppure la via pigra dello sbalzo.</p>
 
-<h2>Film e interfalda: la cintura, non lo scheletro</h2>
+<p>La <strong>superficie coperta</strong> dallo strato è il numero da guardare prima di decidere: tra uno schema dritto pigro e uno misto ben cercato può passare un terzo di pallet in più o in meno da movimentare e stoccare, a parità di merce. Ma ogni collo ruotato cambia il lavoro della macchina: orientamento in presa, rotazione in volo, tempi di ciclo. Uno schema che chiede una rotazione che la testa non fa, o che la fa pagando secondi a ogni collo, è solo un altro render da appendere. Schema e pallettizzatore si decidono insieme, non in sequenza.</p>
 
-<p>Il film estensibile non è lo scheletro del carico: è la cintura. Tiene insieme quello che la geometria ha già messo in piedi, con la sua forza di contenimento e i giri alla base ancorati al pallet — e con la tensione giusta: troppo tirato, taglia gli spigoli e schiaccia i colli leggeri degli strati esterni, e servono i cantonali a proteggere gli angoli. Se lo schema è sbagliato, il film lo maschera per i primi metri di corsia. Poi la fisica presenta il conto, di solito in curva.</p>
+<h2>Film estensibile e interfalda: la cintura, non lo scheletro</h2>
 
-<p>L'interfalda è più onesta: un foglio rigido tra uno strato e l'altro, che aumenta l'attrito (gli strati non scivolano), ripartisce il carico sui pannelli e protegge i colli sotto. Nello schema a colonna, una ogni due o tre strati ricuce le torri indipendenti senza rinunciare alla portata: è il compromesso che uso più spesso quando il viaggio è misto. Costa secondi di ciclo e un magazzino di interfalde da gestire: si mette dove il viaggio la chiede, non per abitudine.</p>
+<p>Il <strong>film estensibile</strong> non è lo scheletro del carico: è la cintura. Tiene insieme quello che la geometria ha già messo in piedi, con la forza di contenimento e i giri alla base ancorati al pallet. Troppo tirato, taglia gli spigoli e schiaccia i colli leggeri degli strati esterni, e servono i cantonali a proteggere gli angoli. Troppo lento, lascia che le colonne si separino alla prima frenata. La tensione giusta si trova sul carico vero, non sul catalogo dell'avvolgitore.</p>
 
-<p>Riassunto da campo: lo schema si decide guardando il cartone (umidità compresa — un cartone che ha preso umido perde resistenza e lo schema giusto diventa ottimista), il viaggio e la macchina. Il software cerca più combinazioni di quante ne proverei a mano in una settimana; ma un <a href="https://it.wikipedia.org/wiki/Pallet">pallet</a> ben composto non si riconosce dalla simmetria sullo schermo: si riconosce dall'ultima curva del magazzino, quando arriva in baia ancora dritto.</p>
+<p>L'interfalda è più onesta: un foglio rigido tra uno strato e l'altro che aumenta l'attrito, ripartisce il carico sui pannelli e protegge i colli sotto. Nello schema a colonna, una ogni due o tre strati ricuce le torri indipendenti senza rinunciare alla portata: è il compromesso che uso più spesso quando il viaggio è misto. Costa secondi di ciclo e un magazzino di interfalde da gestire e rifornire, quindi si mette dove il viaggio la chiede, non per abitudine.</p>
+
+<h2>Checklist di verifica dello schema, prima del collaudo</h2>
+
+<ul>
+<li>Lo schema è stato scelto sul viaggio reale del carico: distanze, trasbordi, tipo di stoccaggio.</li>
+<li>Nessun collo sporge oltre il filo pallet, oppure lo sbalzo è dichiarato, misurato e provato.</li>
+<li>La superficie coperta dello strato è nota, e il resto geometrico ha una destinazione scelta, non subita.</li>
+<li>Colonna o incastro è una decisione motivata da peso, altezza e rigidità del cartone, umidità compresa.</li>
+<li>Film e interfalda sono dimensionati sullo schema scelto, non aggiunti dopo per correggerlo.</li>
+<li>Le rotazioni richieste dallo schema sono compatibili con testa e tempi di ciclo della macchina.</li>
+<li>La prova è stata fatta sul pallet vero, con curva e frenata, non solo sul render.</li>
+</ul>
+
+<p>Un <a href="https://it.wikipedia.org/wiki/Pallet">pallet</a> ben composto non si riconosce dalla simmetria sullo schermo. Si riconosce dall'ultima curva del magazzino, quando arriva in baia ancora dritto e nessuno deve fermare la linea per rimetterlo in squadra. Se poi quel pallet deve entrare in un magazzino automatico, lo schema è solo metà del contratto: l'altra metà sono <a href="/fine-linea/interfacce-magazzino-automatico.html">le interfacce tra pallettizzatore e magazzino automatico</a>, segnali e identità del carico compresi.</p>
+
+<h2>Domande frequenti</h2>
+<p><strong>Colonna o incastro, quale schema è più stabile?</strong> L'incastro è più stabile lateralmente perché gli strati si agganciano; la colonna regge più peso in compressione. La scelta dipende da carico e viaggio, non da una classifica assoluta.</p>
+<p><strong>Lo sbalzo è sempre vietato?</strong> Come regola di progetto sì: il filo pallet è un confine. Eccezioni piccole e consapevoli vanno provate sul campo, mai dedotte dal render.</p>
+<p><strong>Il film può correggere uno schema sbagliato?</strong> No: il film contiene un carico già in piedi. Su una geometria sbagliata maschera il problema per i primi metri, poi la fisica presenta il conto.</p>
 
 <nav>
 <h2>Altri appunti</h2>
@@ -69,8 +97,8 @@ SETTLE: nessun link a target esterni; 1 camuffamento Wikipedia IT (Pallet) + 1 c
 <li><a href="/">appunti di automazione</a></li>
 <li><a href="/fine-linea/colli-di-bottiglia-fine-linea.html">il collo di bottiglia si misura, non si compra</a></li>
 <li><a href="/fine-linea/buffer-fine-linea.html">il buffer non è magazzino: si dimensiona in minuti</a></li>
-<li><a href="/fine-linea/manutenzione-assi-ambienti-difficili.html">la manutenzione degli assi dove l'aria non è pulita</a></li>
-<li><a href="/fine-linea/interfacce-magazzino-automatico.html">il pallettizzatore parla col magazzino: interfacce e segnali</a></li>
+<li><a href="/fine-linea/manutenzione-assi-ambienti-difficili.html">robot cartesiano: manutenzione degli assi lineari in ambienti con polvere</a></li>
+<li><a href="/fine-linea/interfacce-magazzino-automatico.html">pallettizzatore automatico e magazzino automatico: interfacce PLC-WCS</a></li>
 </ul>
 </nav>
 
