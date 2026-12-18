@@ -1,0 +1,125 @@
+<!--
+Titolo: Pallettizzatore automatico per colli misti: stabilità quando i formati cambiano
+URL invariata: https://unitalineari.blogspot.com/2020/07/linearlead-pallettizzazione-robotizzata.html
+Foto da caricare: assets/isola-pallettizzazione-portale-cartesiano-colli-misti.jpg
+Alt: Isola di pallettizzazione con portale cartesiano e barriere di sicurezza per colli di formati diversi
+Formato Blogger: segmento src /s1600/, width 640, height 481
+Immagine in evidenza: stessa foto
+Nota: link vecchio a pinze-per-robot rimosso, ripuntato a regina.
+-->
+
+<p>Un pallet composto con scatole tutte uguali è, tutto sommato, un problema ordinato. Si decide lo strato, lo si ripete, si controlla che gli angoli restino allineati e che il carico non sporga oltre il bordo. Quando invece arrivano <strong>colli misti</strong>, la faccenda cambia in fretta: una scatola lunga, poi una bassa e pesante, poi un formato che fino a un minuto prima non si era visto. Il pallettizzatore deve continuare a lavorare, certo, ma soprattutto deve lasciare un pallet che regga il trasporto, l'avvolgimento e la movimentazione in magazzino senza trasformarsi in una torre incerta.</p>
+
+<p>È qui che molte valutazioni si fermano alla domanda sbagliata. Non basta chiedere se il robot riesce a prendere e posare formati diversi: quasi sempre, entro certi limiti, la risposta è sì. La domanda più utile è un'altra. Con quella sequenza reale di colli, con quei pesi e con quelle tolleranze, che tipo di pallet viene fuori alla fine del turno? Perché un pallet stabile non nasce dalla singola posa corretta, ma dall'insieme delle scelte fatte strato dopo strato.</p>
+
+<figure>
+  <img src="FOTO-DA-CARICARE" alt="Isola di pallettizzazione con portale cartesiano e barriere di sicurezza per colli di formati diversi" width="640" height="481" />
+  <figcaption>Isola di pallettizzazione con portale cartesiano e barriere di sicurezza per colli di formati diversi</figcaption>
+</figure>
+
+<p>Per questo, quando si valuta <a href="https://assilineari.it/prodotti/pallettizzatore/">un pallettizzatore che compone pallet stabili anche con colli misti</a>, conviene partire dai dati di produzione e non dal catalogo. Servono i formati che passano davvero in linea, la loro frequenza, l'ordine con cui arrivano e il modo in cui il pallet finito viene poi trattato. Un conto è un pallet che resta fermo a pochi metri dalla cella, un altro è un carico che viene prelevato, girato, caricato su camion e magari riaperto a valle per una preparazione ordini. La stabilità richiesta non è la stessa, e fingere che lo sia porta quasi sempre a sorprese.</p>
+
+<h2>Sequenza nota o sequenza casuale: non è un dettaglio</h2>
+
+<p>La prima distinzione da fare riguarda la sequenza. In alcuni impianti l'ordine dei colli è noto in anticipo: la produzione lavora per lotti, oppure un sistema a monte comunica che cosa sta arrivando e in quale successione. In quel caso lo <strong>schema di pallettizzazione</strong> può essere ragionato prima, quasi come un piano di carico. Si decide quali colli vanno sotto, quali possono stare sopra, dove lasciare vuoti accettabili e dove invece un vuoto creerebbe un appoggio debole per lo strato successivo.</p>
+
+<p>Altre volte la sequenza è casuale, o almeno lo sembra dal punto di vista della cella. I colli arrivano da più linee, da un magazzino o da una zona di preparazione, e il pallettizzatore li riceve nell'ordine in cui si presentano. Qui il lavoro diventa più delicato, perché ogni posa condiziona le successive senza che si sappia con certezza che cosa arriverà dopo. Il sistema può seguire regole intelligenti, ma non può inventare il collo giusto al momento giusto se quel collo non c'è.</p>
+
+<p>Detta in modo semplice: con sequenza nota si ottimizza, con sequenza casuale si gestisce un compromesso. Nel primo caso si può puntare a pallet compatti, regolari e ripetibili. Nel secondo bisogna accettare che la priorità diventi la tenuta complessiva, anche a costo di qualche vuoto in più o di un'altezza meno uniforme. Chi promette lo stesso risultato in entrambe le situazioni, senza parlare di buffer o di riordino a monte, sta saltando il passaggio più importante.</p>
+
+<p>C'è poi una situazione intermedia, molto frequente nella pratica. La sequenza è nota solo per un tratto breve: si sa che cosa sta arrivando nei prossimi colli, ma non si conosce l'intero pallet in anticipo. Anche questa informazione parziale aiuta, perché permette di evitare le scelte più penalizzanti, per esempio posare subito un collo leggero e ingombrante in una posizione che poi impedirebbe di appoggiare bene un collo pesante. Non è ottimizzazione completa, ma è già un modo per non lavorare alla cieca.</p>
+
+<h2>Le regole di stabilità che contano davvero</h2>
+
+<p>Quando i formati cambiano, la <strong>stabilità del pallet</strong> dipende da poche regole di fondo, applicate con coerenza. La prima è quasi banale, ma viene violata più spesso di quanto si pensi: i colli pesanti vanno sotto, quelli leggeri sopra. Sembra ovvio finché la sequenza non costringe a fare il contrario, magari perché il collo pesante arriva tardi e il pallet è già a metà altezza. In quel caso il problema non è il robot, è l'ordine di arrivo.</p>
+
+<p>La seconda regola riguarda il baricentro. Un carico con il peso concentrato in alto o spostato verso un lato è più sensibile a urti, frenate e piccole inclinazioni durante la movimentazione. Tenere il baricentro basso e il più possibile centrato rispetto alla base del <a href="https://it.wikipedia.org/wiki/Pallet">pallet</a> non è un vezzo teorico: è ciò che separa un pallet che viaggia tranquillo da uno che arriva con gli strati superiori scivolati di qualche centimetro, abbastanza da complicare scarico e stoccaggio.</p>
+
+<p>La terza regola è l'incastro tra strati. Quando possibile, i colli di uno strato non dovrebbero appoggiare esattamente sopra le giunzioni di quello inferiore, perché le linee di discontinuità si sommano e il carico tende a lavorare come blocchi separati. Alternare orientamenti e sfalsare le giunzioni aiuta a legare l'insieme. Con formati misti non sempre si riesce a farlo in modo pulito, ma anche un incastro parziale, ottenuto ruotando alcuni colli, vale più di una pila perfettamente allineata e fragile.</p>
+
+<p>La quarta regola riguarda lo sbalzo. Un collo che sporge oltre il bordo del pallet è esposto a urti e, se è pesante, crea un momento che tira il carico verso l'esterno. Piccole sporgenze possono essere tollerate in alcuni contesti, ma vanno decise consapevolmente, non subite perché lo schema non tornava. Lo stesso vale per i vuoti interni: un vuoto in mezzo allo strato può essere innocuo se sopra ci sono colli rigidi e ben appoggiati, oppure diventare il punto in cui lo strato superiore si incurva e cede.</p>
+
+<p>Infine c'è la superficie di appoggio. Scatole deformate, film che scivola, cartone umido o colli con fondo non piano cambiano il comportamento del pallet anche se le dimensioni nominali sono corrette. Sono dettagli che in una scheda tecnica non compaiono, ma in produzione si vedono subito. Anche la presa, in questo quadro, è solo un passaggio: conta che il collo venga posato dove serve, senza ruotarlo o trascinarlo, ma la tenuta finale si gioca nella geometria del carico.</p>
+
+<h2>Problemi tipici dei colli misti e come verificarli</h2>
+
+<p>Per rendere il discorso più concreto, ecco i problemi che tornano più spesso quando i formati non sono uniformi, insieme alla regola da applicare e alla verifica da fare prima di dare per buona una soluzione.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Problema con colli misti</th>
+      <th>Regola da applicare</th>
+      <th>Verifica pratica</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Colli pesanti che arrivano a pallet già iniziato</td>
+      <td>Pesanti sotto, leggeri sopra; se la sequenza non lo consente, valutare riordino o buffer</td>
+      <td>Simulare o provare la sequenza reale di un turno, non solo il caso ideale</td>
+    </tr>
+    <tr>
+      <td>Baricentro alto o spostato verso un lato</td>
+      <td>Distribuire il peso in basso e verso il centro della base</td>
+      <td>Controllare il pallet finito dopo avvolgimento e dopo una movimentazione di prova</td>
+    </tr>
+    <tr>
+      <td>Giunzioni allineate tra strati successivi</td>
+      <td>Sfalsare le giunzioni e alternare gli orientamenti quando i formati lo permettono</td>
+      <td>Osservare il carico dall'alto strato per strato e segnare le linee di discontinuità</td>
+    </tr>
+    <tr>
+      <td>Colli che sporgono oltre il bordo</td>
+      <td>Evitare lo sbalzo, soprattutto con colli pesanti o fragili</td>
+      <td>Misurare la sporgenza massima e confrontarla con i vincoli di trasporto e scaffalatura</td>
+    </tr>
+    <tr>
+      <td>Vuoti interni che indeboliscono l'appoggio</td>
+      <td>Lasciare vuoti solo dove lo strato superiore resta ben sostenuto</td>
+      <td>Verificare che i colli superiori non si incurvino né scivolino nei vuoti</td>
+    </tr>
+    <tr>
+      <td>Altezze di strato molto diverse tra loro</td>
+      <td>Raggruppare colli di altezza simile nello stesso strato, quando la sequenza lo consente</td>
+      <td>Controllare la planarità di ogni strato prima di posare quello successivo</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>La tabella aiuta, ma non sostituisce la prova sul campo. Il modo più onesto per validare una configurazione è comporre pallet con la sequenza reale, o con la sequenza peggiore che si presenta con una certa regolarità, e poi muoverli come verrebbero mossi in magazzino. Se il carico regge quella prova, si può discutere di ottimizzazioni. Se non la regge, aumentare la velocità del ciclo non risolve nulla.</p>
+
+<h2>Quando serve un buffer o un sequenziamento a monte</h2>
+
+<p>Arriva un punto in cui le regole di posa, da sole, non bastano. Succede quando i colli pesanti arrivano sistematicamente tardi, quando i formati sono troppo diversi per convivere nello stesso strato o quando il pallet deve rispettare vincoli rigidi di altezza e sagoma. In questi casi la soluzione non è chiedere al pallettizzatore di essere più furbo, ma dargli la possibilità di scegliere l'ordine di posa.</p>
+
+<p>Un buffer, in pratica, è una zona di accumulo in cui alcuni colli possono attendere mentre altri vengono posati prima. Non serve accumulare tutto: spesso basta poter trattenere pochi colli per rimettere in ordine la sequenza, per esempio tenendo da parte un collo leggero finché non è stato posato quello pesante che deve stare sotto. Il sequenziamento a monte fa un lavoro simile, ma prima della cella, riordinando il flusso in arrivo in base a regole concordate.</p>
+
+<p>Naturalmente buffer e sequenziamento hanno un costo in spazio, complessità e gestione. Vanno quindi giustificati dai dati: se il problema si presenta una volta al mese, forse basta accettare un pallet meno elegante o un intervento manuale occasionale. Se invece si presenta a ogni turno, il buffer non è un accessorio, è la condizione per ottenere pallet stabili in modo ripetibile. La stessa logica vale per la separazione dei flussi: a volte conviene dedicare pallet diversi a famiglie di formati incompatibili, invece di forzare tutto in un unico carico.</p>
+
+<p>Vale la pena ricordare anche il ruolo dell'avvolgimento. Il film aiuta a tenere insieme il carico e protegge da piccoli scivolamenti, ma non corregge un pallet nato male. Se il baricentro è alto, se ci sono sbalzi importanti o vuoti che fanno cedere gli strati, l'avvolgitore può solo mascherare il problema per qualche metro. Nel <strong>fine linea</strong>, pallettizzazione e avvolgimento vanno pensati insieme, ma in quest'ordine: prima un carico geometricamente sano, poi il film che lo consolida.</p>
+
+<h2>Checklist: i dati SKU da raccogliere prima di decidere</h2>
+
+<p>Prima di parlare di configurazioni, conviene raccogliere i dati dei colli con un minimo di disciplina. Non servono settimane di studio, ma servono informazioni vere, non valori copiati da una scheda commerciale. Una checklist ragionata potrebbe essere questa:</p>
+
+<ul>
+  <li>elenco completo dei formati che passano in linea, con lunghezza, larghezza e altezza misurati sul collo reale, imballo incluso;</li>
+  <li>peso di ciascun formato e sua variabilità, perché un collo che a volte pesa il doppio cambia le regole di posa;</li>
+  <li>frequenza di ciascun formato sul totale dei colli, distinta per turno o per famiglia di produzione se i mix cambiano;</li>
+  <li>sequenza tipica di arrivo e sequenza peggiore ricorrente, con un'indicazione di quanto anticipo si ha nel conoscere l'ordine;</li>
+  <li>rigidità e comportamento del collo: scatola che regge il carico sopra di sé oppure collo deformabile che non può stare sotto;</li>
+  <li>superfici di contatto, presenza di film, etichette o parti sporgenti che influenzano attrito e appoggio;</li>
+  <li>vincoli sul pallet finito: altezza massima, sagoma ammessa, tipo di pallet, eventuali divieti di sbalzo;</li>
+  <li>destinazione del carico e movimentazioni previste, dal semplice trasferimento in magazzino al trasporto su strada;</li>
+  <li>eccezioni note: formati rari, colli fuori misura, resi o rilavorazioni che rientrano nel flusso;</li>
+  <li>crescita prevista del mix, perché un nuovo formato introdotto tra un anno può rendere debole uno schema nato per i formati di oggi.</li>
+</ul>
+
+<p>Con questi dati in mano, la conversazione cambia tono. Si può ragionare su quali pallet sono componibili in modo stabile, quali richiedono un riordino della sequenza e quali, onestamente, andrebbero separati. È lo stesso approccio che vale per altre scelte di automazione: prima il processo reale, poi la macchina. Chi vuole approfondire il confronto tra architetture diverse può leggere anche la riflessione su <a href="https://unitalineari.blogspot.com/2026/11/umanoidi-vs-robot-cartesiani-in.html">umanoidi e robot cartesiani in produzione</a>, mentre per il quadro generale dei passaggi di un progetto di automazione resta utile la pagina dedicata ai <a href="https://unitalineari.blogspot.com/2020/07/quali-sono-i-passaggi-chiave-per.html">passaggi chiave per impostare correttamente l'intervento</a>.</p>
+
+<h2>In sintesi: la stabilità si progetta, non si spera</h2>
+
+<p>Un pallettizzatore automatico per colli misti non si giudica dal singolo ciclo, ma dal pallet che lascia dietro di sé, turno dopo turno. Se la sequenza è nota, si può ottimizzare lo schema e ottenere carichi compatti e regolari. Se la sequenza è casuale, bisogna lavorare di regole: pesanti sotto, baricentro basso e centrato, incastro tra strati, sbalzi sotto controllo e vuoti solo dove non indeboliscono l'appoggio. Quando nemmeno le regole bastano, la risposta sta a monte, in un buffer o in un sequenziamento che restituisca al sistema la possibilità di scegliere.</p>
+
+<p>La parte incoraggiante è che quasi tutti questi problemi si vedono in anticipo, a patto di guardare i dati giusti. Formati, pesi, frequenze e sequenze reali raccontano già che tipo di pallet verrà fuori. Raccoglierli prima, con la checklist qui sopra, costa poco e evita la scoperta più sgradevole: accorgersi a impianto avviato che il robot posa benissimo, ma il carico non sta in piedi.</p>
