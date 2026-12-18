@@ -1,0 +1,126 @@
+<!--
+Titolo: Pallettizzatore robotizzato: quale configurazione di unità lineari scegliere
+URL invariata: https://unita-lineari-linearlead.blogspot.com/2023/03/blog-post.html
+Nota slug: blog-post non modificabile senza perdere URL.
+Foto: assets/unita-lineari-robot-cartesiano-configurazione.jpg
+Orientamento: VERTICALE
+Alt: Unità lineari in alluminio di un robot cartesiano leggero a portale, carrelli e assi in vista frontale
+Blogger: caricare la foto, usare segmento /s1600/, width 450, height 600.
+Immagine in evidenza: stessa foto.
+Nel corpo, sostituire FOTO-DA-CARICARE con l'URL Blogger definitivo contenente /s1600/.
+-->
+<p>Quando si parla di pallettizzatore robotizzato, la domanda che arriva per prima è quasi sempre la stessa: quanto costa, quanto è grande, quanti colli fa all'ora. Sono domande legittime, per carità, ma arrivano un passo troppo presto. Prima viene il lavoro che la macchina deve fare ogni giorno, con i formati veri, le baie vere e gli ingombri veri del reparto. La configurazione delle <strong>unità lineari</strong> nasce da lì. Se si parte dal catalogo e si prova a far entrare il processo dentro una struttura già decisa, il rischio è comprare assi in più dove non servono e scoprire troppo tardi che manca proprio il movimento che avrebbe reso semplice il ciclo.</p>
+
+<p>Il punto, detto in modo molto pratico, è che monocolonna, portale, portale multibaia e settimo asse non sono quattro livelli di prestigio. Sono quattro risposte a problemi diversi. Una cella compatta con una sola postazione pallet non ha bisogno della stessa architettura di una linea che alimenta tre baie, alterna due formati e deve lasciare libero il passaggio dei carrelli. Allo stesso modo, una macchina che lavora sempre sullo stesso collo, con uno <strong>schema di pallettizzazione</strong> stabile da anni, può permettersi scelte più semplici di una cella che cambia ricetta più volte al turno. Per questo, quando si valuta <a href="https://assilineari.it/prodotti/pallettizzatore/">il pallettizzatore cartesiano configurato sulle baie che servono davvero</a>, la prima cosa da mettere sul tavolo non è il disegno della struttura: è la mappa del lavoro.</p>
+
+<h2>Partire dal lavoro, non dalla struttura</h2>
+
+<p>La mappa del lavoro sembra una cosa banale finché non la si scrive. Quante postazioni pallet devono essere servite contemporaneamente? Il collo arriva sempre dalla stessa direzione o ci sono due nastri di ingresso? Il pallet vuoto entra con rulliera, con transpallet o con carrello elevatore? L'operatore deve poter intervenire senza fermare tutta la cella? E ancora: il prodotto è rigido, deformabile, fragile, pesante, con baricentro spostato? Un cartone da pochi chili e un sacco che si assesta durante la presa raccontano due storie diverse, anche se alla fine entrambi finiscono sullo stesso <a href="https://it.wikipedia.org/wiki/Pallet">pallet</a>.</p>
+
+<p>Qui si vede subito se la configurazione è coerente. Se le baie sono due ma una viene usata solo in emergenza, forse non serve un portale lungo che le copre entrambe con la stessa corsa: potrebbe bastare una soluzione più compatta, con una gestione intelligente delle attese. Se invece le due baie lavorano in parallelo, con prodotti diversi e cambi frequenti, la corsa utile, la velocità di trasferimento e la possibilità di non far aspettare il nastro diventano decisivi. Non è una questione di “più grande è meglio”. È una questione di movimenti necessari, tempi morti e spazio reale intorno alla macchina.</p>
+
+<p>Anche l'altezza merita più attenzione di quanta ne riceva di solito. In molti reparti il limite non è il pavimento, ma quello che sta sopra: passerelle, canaline, tubazioni, un soppalco, il filo inferiore di una trave. Una configurazione che sulla carta sembra perfetta può diventare scomoda se l'asse verticale, la pinza e il collo sollevato devono passare a pochi centimetri da un ostacolo. E poi c'è la manutenzione: se per raggiungere un carrello o un motore bisogna smontare mezza protezione, quella scelta la si paga per anni, un intervento alla volta.</p>
+
+<!-- FOTO: sostituire FOTO-DA-CARICARE con URL Blogger /s1600/; foto verticale 450x600; stessa foto anche in evidenza. -->
+<figure style="margin: 1.5em auto; text-align: center;">
+  <img src="FOTO-DA-CARICARE" alt="Unità lineari in alluminio di un robot cartesiano leggero a portale, carrelli e assi in vista frontale" width="450" height="600" />
+  <figcaption>Unità lineari in alluminio di un robot cartesiano leggero a portale, carrelli e assi in vista frontale</figcaption>
+</figure>
+
+<h2>Monocolonna: compatta, quando la baia è una sola</h2>
+
+<p>La monocolonna è la configurazione che ha senso quando il lavoro è concentrato: una postazione pallet principale, un ingresso colli ben definito, spazio laterale limitato e un ciclo che non richiede di raggiungere punti molto lontani tra loro. La struttura occupa poco, lascia libera buona parte dell'area intorno alla baia e si integra bene in celle dove il pallet viene movimentato da rulliere o dove l'operatore deve accedere spesso per controlli e piccole regolazioni.</p>
+
+<p>Il suo limite emerge quando le richieste crescono in direzioni diverse. Se domani si aggiunge una seconda baia lontana dalla prima, o se il nastro di ingresso si sposta, la monocolonna può trovarsi a dover coprire distanze per cui non è nata. Lo stesso vale quando il formato del collo cambia molto e la presa deve lavorare su un'area ampia del pallet con traiettorie articolate. Non significa che sia una scelta debole: significa che va scelta per il lavoro che fa bene, senza chiederle di diventare, un domani, una macchina diversa.</p>
+
+<p>Un esempio tipico è la fine linea di una confezionatrice singola, con un solo formato dominante e cambi rari. In quel caso la semplicità è un valore vero: meno struttura, installazione più rapida, accessi più liberi. Il ragionamento cambia se quella stessa linea, nel piano industriale, dovrà alimentare una seconda postazione entro pochi anni. A quel punto conviene dirlo subito, in fase di progetto, invece di scoprirlo quando il pavimento è già segnato e le protezioni sono già state ordinate.</p>
+
+<h2>Portale a due assi orizzontali: libertà sul piano del pallet</h2>
+
+<p>Il portale con due assi orizzontali, completato dall'asse verticale, è la configurazione classica del robot cartesiano per pallettizzazione. La trave superiore copre l'area di lavoro e il carrello si muove sul piano, raggiungendo con precisione le posizioni del layer. È una geometria naturale per costruire strati ordinati, ruotare il collo quando serve e gestire schemi diversi senza dover ripensare la meccanica a ogni ricetta.</p>
+
+<p>Questa libertà si paga in ingombro e in struttura. Il portale ha bisogno di appoggi, di spazio in altezza e di una progettazione attenta delle corse: una corsa più lunga del necessario non è gratis, perché aumenta masse in movimento, tempi di trasferimento e sollecitazioni. D'altra parte, quando le baie sono due, quando i formati cambiano o quando lo schema richiede posizionamenti molto variati, il portale ripaga la sua presenza con cicli puliti e una gestione più semplice delle eccezioni.</p>
+
+<p>Vale la pena ricordare una cosa che in reparto si capisce subito: la precisione di posizionamento non dipende solo dall'asse. Dipende anche da come il collo viene presentato, da come viene preso, da quanto il prodotto si deforma e da quanto il pallet è ripetibile. Un portale ben dimensionato aiuta, ma non corregge un ingresso colli irregolare. Prima di allungare una corsa, conviene guardare dove nasce davvero la variabilità del ciclo.</p>
+
+<h2>Portale multibaia: quando le postazioni lavorano insieme</h2>
+
+<p>Il portale multibaia entra in gioco quando le postazioni pallet sono più di una e devono essere servite in modo continuo, magari con prodotti o formati diversi. La corsa lunga permette di spostarsi da una baia all'altra senza duplicare la macchina, e la logica di controllo può dare priorità alla postazione che rischia di bloccare la linea. È la configurazione che si valuta quando il problema non è il singolo ciclo, ma l'equilibrio dell'intera fine linea.</p>
+
+<p>Qui il limite principale è il tempo di trasferimento. Ogni metro in più tra una baia e l'altra è tempo in cui la pinza viaggia senza produrre, e se le baie sono molte e i colli arrivano fitti, quel tempo si sente. Per questo il multibaia funziona bene quando le postazioni sono allineate in modo razionale, i percorsi sono liberi e la sequenza di lavoro è studiata per ridurre gli spostamenti a vuoto. Se le baie sono sparse in giro per il reparto, forse il problema non si risolve allungando il portale: si risolve ripensando il layout.</p>
+
+<p>C'è poi il tema della continuità. Con più baie, una postazione può essere in cambio pallet mentre l'altra continua a ricevere colli: è un vantaggio concreto, ma richiede che rulliere, protezioni, sensori e logica di scambio siano progettati insieme. Un portale lungo sopra baie mal coordinate dà solo l'illusione della flessibilità. La flessibilità vera si vede quando un pallet pieno esce, uno vuoto entra e la linea a monte non se ne accorge nemmeno.</p>
+
+<h2>Settimo asse: spostare la macchina invece di allungare tutto</h2>
+
+<p>Il settimo asse, cioè la traslazione dell'intera struttura su una base lineare, risolve un problema diverso: raggiungere postazioni distanti senza costruire un portale enorme. La macchina si sposta lungo una direzione e, una volta in posizione, lavora con la sua geometria abituale. È una soluzione da valutare quando le baie sono lontane tra loro, quando lo spazio in altezza è limitato o quando la stessa cella deve servire punti che un unico portale coprirebbe solo con corse molto lunghe.</p>
+
+<p>Anche qui, però, non è una bacchetta magica. Lo spostamento dell'intera struttura richiede tempo, una base ben allineata, protezioni pensate per un'area di lavoro che si muove e una logica di sicurezza coerente con le posizioni raggiunte. Se gli spostamenti sono frequenti e i colli arrivano in rapida successione, il tempo di traslazione può diventare il collo di bottiglia. Se invece gli spostamenti sono pochi e le baie sono distanti, il settimo asse può essere la scelta più pulita, perché evita di trascinare una struttura sovradimensionata sopra tutto il reparto.</p>
+
+<p>La domanda giusta, insomma, non è “il settimo asse serve?”. La domanda giusta è: quante volte al turno la macchina dovrebbe spostarsi, e cosa succede alla linea mentre si sposta? Se la risposta è “poche volte, e il nastro ha accumulo sufficiente”, la configurazione merita di essere studiata. Se la risposta è “in continuazione”, probabilmente layout e baie vanno ripensati prima degli assi.</p>
+
+<h2>Tabella rapida: configurazione, quando conviene, limite</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Configurazione</th>
+      <th>Quando conviene</th>
+      <th>Limite da guardare</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Monocolonna</td>
+      <td>Una baia principale, ingresso colli definito, spazio laterale ridotto, formati abbastanza stabili.</td>
+      <td>Crescita difficile se si aggiungono baie lontane o ingressi in posizioni diverse.</td>
+    </tr>
+    <tr>
+      <td>Portale a due assi orizzontali</td>
+      <td>Posizionamento libero sul piano del pallet, schemi variati, una o due baie vicine, cambi ricetta frequenti.</td>
+      <td>Ingombro in altezza e struttura più importante; corse eccessive allungano i trasferimenti.</td>
+    </tr>
+    <tr>
+      <td>Portale multibaia</td>
+      <td>Più postazioni allineate da servire in continuo, anche con prodotti diversi e cambio pallet senza fermare la linea.</td>
+      <td>Tempi di trasferimento tra baie lontane e necessità di coordinare rulliere, sensori e protezioni.</td>
+    </tr>
+    <tr>
+      <td>Settimo asse di traslazione</td>
+      <td>Baie distanti tra loro, spostamenti non troppo frequenti, alternative con portale molto lungo poco razionali.</td>
+      <td>Tempo di spostamento dell'intera struttura, base da allineare e area di sicurezza più ampia da gestire.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>La tabella aiuta a orientarsi, ma non sostituisce il sopralluogo. Due celle con lo stesso numero di baie possono richiedere configurazioni diverse perché cambiano le distanze, l'altezza libera, il modo in cui il pallet entra ed esce e perfino le abitudini degli operatori. Chi lavora in produzione lo sa: il layout disegnato in ufficio e il layout vissuto in reparto sono parenti, non gemelli.</p>
+
+<h2>Checklist prima di scegliere</h2>
+
+<p>Prima di fissare la configurazione, conviene rispondere per iscritto a poche domande molto concrete. Non servono relazioni lunghe: serve che le risposte siano quelle vere, non quelle sperate.</p>
+
+<ul>
+  <li>Baie: quante postazioni pallet servono oggi, quante potrebbero servire tra tre o cinque anni, e sono allineate o sparse? Una baia futura già prevista cambia la scelta di oggi.</li>
+  <li>Cadenza reale: quanti colli arrivano nel picco, non solo in media? La <strong>cadenza</strong> di picco, con i suoi accumuli e le sue pause, è quella che mette alla prova trasferimenti e cambi pallet.</li>
+  <li>Cambio formato: quante volte al turno si cambia ricetta, quanto cambia la dimensione del collo e quanto tempo richiede davvero il <strong>cambio formato</strong> completo, pinza e protezioni comprese?</li>
+  <li>Spazio in altezza: qual è l'altezza libera reale sopra la cella, ostacoli compresi? Trave, asse verticale, pinza e collo sollevato devono passare con margine, anche in manutenzione.</li>
+  <li>Ingresso e uscita pallet: rulliere, transpallet o carrello elevatore? Il modo in cui il pallet vuoto arriva e quello pieno esce decide protezioni, attese e accessi.</li>
+  <li>Prodotto e presa: peso, deformabilità, fragilità e baricentro del collo sono compatibili con la pinza prevista per tutti i formati, o solo per quello principale?</li>
+  <li>Ambiente e manutenzione: polvere, umidità e accessibilità degli assi sono stati considerati? Su questo punto tornano utili due letture dello stesso blog: <a href="https://unita-lineari-linearlead.blogspot.com/2026/11/polvere-di-cartone-farina-segatura-gli.html">come polvere di cartone, farina e segatura mettono alla prova gli assi lineari</a> e <a href="https://unita-lineari-linearlead.blogspot.com/2026/11/unita-lineari-la-manutenzione-che.html">la manutenzione delle unità lineari che evita fermi evitabili</a>.</li>
+</ul>
+
+<p>Se a queste domande si risponde con numeri generici ma onesti — ordini di grandezza, non promesse — la configurazione comincia a emergere da sola. Una baia sola e formati stabili spingono verso la monocolonna. Schemi variati e due baie vicine spingono verso il portale. Postazioni allineate che lavorano insieme chiamano il multibaia. Baie lontane con spostamenti rari fanno pensare al settimo asse. Non è una formula matematica, è un ragionamento di coerenza tra macchina e reparto.</p>
+
+<h2>Gli errori che si pagano dopo</h2>
+
+<p>Il primo errore è dimensionare sulla media e dimenticare il picco. Una cella che regge il ritmo medio ma si ingolfa ogni volta che la linea a monte recupera un fermo crea accumuli, interventi manuali e, alla lunga, la sensazione che “il robot è lento”, anche quando il problema è stato deciso in fase di layout. Il secondo errore è prevedere baie future senza dirlo al progettista: la macchina nasce giusta per oggi e sbagliata per il piano che tutti avevano in testa. Il terzo è trattare l'altezza come un dettaglio, salvo poi scoprire che una canalina attraversa proprio la traiettoria del collo più alto.</p>
+
+<p>C'è anche un errore più sottile: scegliere la configurazione più flessibile “per sicurezza”, senza chiedersi quanto quella flessibilità costi in tempi di trasferimento, protezioni e manutenzione. La flessibilità che non si usa non è neutra: occupa spazio, aggiunge movimenti e complica la cella. Al contrario, una configurazione semplice ma coerente con il lavoro reale tende a dare cicli regolari, accessi liberi e meno sorprese. In produzione, la regolarità vale più dell'eleganza del disegno.</p>
+
+<p>Infine, non dimentichiamo le persone. Una cella ben configurata lascia all'operatore il tempo e lo spazio per controllare, intervenire e capire cosa sta succedendo. Se ogni cambio ricetta richiede manovre scomode o se il cambio pallet blocca tutto per minuti, il problema non è l'operatore: è la configurazione che non ha tenuto conto del lavoro completo, compreso quello umano.</p>
+
+<h2>In sintesi</h2>
+
+<p>Scegliere la configurazione delle unità lineari di un pallettizzatore robotizzato significa decidere come la macchina si muove nel reparto, non solo come si muove sopra il pallet. Monocolonna, portale, multibaia e settimo asse sono strumenti diversi: la scelta giusta è quella che copre le baie necessarie, regge la cadenza di picco, assorbe i cambi formato previsti e sta nello spazio in altezza disponibile, con margine per manutenzione e crescita ragionevole.</p>
+
+<p>Se il ragionamento parte dal lavoro — colli, baie, distanze, altezze, tempi reali — la struttura smette di essere una scommessa e diventa una conseguenza. Ed è proprio lì, in quella conseguenza ben ragionata, che una cella di pallettizzazione comincia a funzionare bene: non il giorno dell'inaugurazione, ma nei turni normali, quando nessuno la guarda e deve semplicemente fare il suo mestiere.</p>
