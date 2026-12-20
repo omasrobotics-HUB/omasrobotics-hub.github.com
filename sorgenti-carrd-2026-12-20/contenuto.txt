@@ -1,0 +1,59 @@
+# Pallettizzatore automatico in reparto: il cambio formato decide i pallet del turno
+
+[Indice della pagina: Cadenza vera](#cadenza-vera) · [Schema e ricette](#schema-e-ricette) · [Baie e cambio pallet](#baie-e-cambio-pallet) · [Layout e accessi](#layout-e-accessi) · [Manutenzione](#manutenzione)
+
+La prima volta che ho cronometrato un fine linea per un'intera mattina, il numero che mi ero portato da casa è durato venti minuti. Sulla carta la cella doveva chiudere un pallet ogni pochi minuti, con margine. In reparto, invece, il ritmo lo decidevano le cose che in riunione non compaiono mai: un cartone arrivato storto sul nastro, l'operatore chiamato al carrello, il pallet vuoto che non era dove doveva essere. La macchina andava. Era il contorno che respirava a un altro passo.
+
+Da allora, quando qualcuno mi chiede quanto produce un pallettizzatore, faccio una domanda che sembra scortese: in quale turno, con quale formato, e con chi intorno? Perché la cadenza di targa è una fotografia scattata nelle condizioni migliori. Il turno vero è un film, e nel film entrano i cambi, le attese e le piccole fermate che nessuno registra perché durano trenta secondi. Sommate, quei trenta secondi diventano pallet mancanti a fine giornata.
+
+[FOTO: assets/pallettizzatore-automatico-portale-cartesiano-reparto.jpg — alt/didascalia: «Pallettizzatore automatico a portale cartesiano rosso in reparto, baie libere sotto la traversa tra scaffalature e pallet per il cambio formato»; stessa foto come immagine in evidenza ove Carrd lo consente, spazio abbondante intorno]
+
+## Cadenza vera: i colli che escono, non quelli promessi {#cadenza-vera}
+
+Il conto onesto parte dai pallet completi usciti dalla cella in un turno intero. Non dal tempo di ciclo del singolo movimento, che pure serve per dimensionare gli assi, ma dal risultato che il magazzino si ritrova in mano. In mezzo ci stanno l'alimentazione dei colli, la formazione dello strato, il posizionamento, il ritorno a vuoto e tutto ciò che la linea a monte riesce davvero a consegnare con continuità.
+
+Qui si capisce perché due impianti con la stessa meccanica possono dare numeri diversi. Se i colli arrivano a strappi, la cella aspetta. Se arrivano troppo vicini, serve un buffer o una separazione che non li faccia litigare sul nastro. Se il formato cambia tre volte a turno, il tempo perso non è solo quello del cambio ricetta: è la prima mezz'ora in cui tutti guardano il primo pallet come si guarda un neonato, pronti a fermare tutto al primo strato storto.
+
+È in questo passaggio che colloco, quando progetto una cella, [il pallettizzatore cartesiano che regge il cambio formato senza perdere il turno](https://assilineari.it/prodotti/pallettizzatore/): non come slogan, ma come criterio di scelta. Una struttura a portale con movimenti lungo assi lineari rende le traiettorie leggibili, le ricette ripetibili e la diagnosi più semplice quando qualcosa non torna. Il resto, però, lo fanno layout, alimentazione e organizzazione del reparto. Chi vende solo il ciclo istantaneo sta vendendo metà della storia.
+
+Un esempio banale, visto più volte: collo da otto chili, due formati alternati, cambio a metà turno. La meccanica reggeva senza sforzo. A perdere tempo era la sequenza di ingresso, perché i due formati arrivavano con orientamenti diversi e l'operatore correggeva a mano un collo su cinque. Sistemato l'orientamento a monte, la stessa cella ha guadagnato più di quanto avrebbe dato un asse più veloce. Morale scomoda: prima di chiedere motori più grandi, guardate dove le mani entrano ancora nel ciclo.
+
+## Schema e ricette: il disegno che deve reggere il viaggio {#schema-e-ricette}
+
+Lo **schema di pallettizzazione** sembra un disegno da ufficio tecnico, e invece è una promessa fatta al magazzino e al trasportatore. Strati a colonne, più semplici da comporre e da leggere, oppure strati incrociati che legano meglio il carico ma chiedono rotazioni e tempi aggiuntivi: la scelta dipende da collo, stabilità richiesta e strada che il pallet deve fare dopo la cella.
+
+Il punto che vedo sottovalutare è la tolleranza reale dei colli. Il cartone nominale da quattrocento millimetri, dopo una giornata umida in magazzino o un riempimento generoso, non è più esattamente quel cartone. Se lo schema è disegnato al millimetro sul nominale, in produzione gli strati cominciano a sporgere, a toccarsi, a chiedere correzioni. Una ricetta parametrizzata sulle misure vere, con margini dichiarati, vale più di uno schema geometricamente perfetto che esiste solo nel CAD.
+
+Anche il **cambio formato** va trattato come parte del ciclo, non come parentesi. Richiamare una ricetta da pannello è facile. Difficile è tutto il resto: guide da regolare, sensori da verificare, primo strato da controllare, eventuale interfoglia da predisporre. Se questi passaggi richiedono attrezzi, chiavi e memoria dell'operatore più esperto, il cambio formato dipenderà sempre da quella persona. Quando è in ferie, la linea lo scopre subito.
+
+Per questo preferisco ricette con nomi che in reparto si capiscono al volo, parametri bloccati dove non devono essere toccati e una procedura di primo pallet scritta in poche righe, appesa dove serve. Non è burocrazia. È il modo per far sì che il turno di notte produca come quello del mattino, senza telefonate.
+
+## Baie e cambio pallet: il tempo che nessuno cronometra {#baie-e-cambio-pallet}
+
+Arriviamo al passaggio che nelle presentazioni occupa una riga e in produzione occupa la giornata: il **cambio pallet**. Il pallet pieno deve uscire, quello vuoto deve entrare, e nel frattempo la linea a monte continua a produrre colli che da qualche parte devono stare. Se la cella ha una sola posizione e nessun accumulo, ogni cambio diventa una fermata. Breve, certo. Ma ripetuta a ogni pallet, per tutti i turni, per anni.
+
+Le **baie pallet** affiancate cambiano la natura del problema. Mentre una baia viene liberata dal carrello, l'altra continua a ricevere strati. Non è un lusso da grandi impianti: è spesso la differenza tra una cadenza dichiarata e una cadenza mantenuta. Certo, serve spazio, e lo spazio in reparto è sempre conteso. Ma va confrontato con il costo nascosto delle micro-fermate, che non compare in nessuna scheda tecnica e compare eccome nel consuntivo.
+
+Anche il pallet vuoto merita rispetto. Un bancale deformato, con tavole rotte o quote fuori tolleranza, sposta il riferimento di tutto lo strato. La cella può essere precisa al decimo e costruire comunque un carico storto, perché è partita da una base storta. Controllare la qualità dei pallet in ingresso sembra un compito da magazzino, e invece è un pezzo del processo di pallettizzazione. Lo stesso vale per l'interfoglia, quando serve: se manca, se è storta, se il magazzino delle interfoglie è vuoto, il ciclo si ferma per un foglio di cartone. Succede, e fa più rabbia di un guasto vero.
+
+A proposito di basi: il [pallet](https://it.wikipedia.org/wiki/Pallet) standardizzato è una di quelle invenzioni noiose che reggono la logistica moderna. Dimensioni condivise, movimentazione prevedibile, carichi che si possono pianificare. Quando in reparto si deroga allo standard senza dirlo al progetto, la cella è la prima a pagare il conto.
+
+## Layout e accessi: la pianta non basta, serve la sezione {#layout-e-accessi}
+
+Disegnare una cella in pianta è necessario e insufficiente. In pianta tutto entra sempre: il portale, le baie, il nastro, il passaggio del carrello. Poi si va in reparto e si scopre il canale dell'aria sopra la traversa, la lampada nel punto sbagliato, la colonna che in pianta era un quadratino innocente e in realtà taglia la corsa utile.
+
+Per questo chiedo sempre una sezione laterale con le quote critiche: altezza libera sotto la traversa, ingombro dell'asse verticale in posizione raccolta, spazio per entrare a fare manutenzione senza smontare mezza cella. Dieci minuti di sezione risparmiano discussioni molto più lunghe in cantiere, quando spostare una struttura costa giornate e non righe di disegno.
+
+Gli accessi contano quanto le corse. Chi deve entrare per liberare un collo incastrato, pulire un sensore o controllare una guida deve poterlo fare in sicurezza e senza acrobazie. Se l'unico modo è arrampicarsi, quel controllo verrà rimandato. Non per pigrizia: per sopravvivenza organizzativa, come dico sempre. Una cella scomoda da raggiungere è una cella che verrà mantenuta male, e la manutenzione rimandata si presenta poi come fermo improvviso nel momento peggiore, di solito il venerdì pomeriggio.
+
+Anche i **colli all'ora** andrebbero letti insieme al layout, non separati. Una cella veloce ma irraggiungibile, con il carrello che attraversa il percorso dell'operatore e le baie che si contendono lo stesso corridoio, produrrà meno di una cella sobria disegnata intorno alle persone che ci lavorano. I layout senza persone sono i miei preferiti da correggere: belli, puliti, e sbagliati.
+
+## Manutenzione: la precisione si conserva, non si compra {#manutenzione}
+
+Guide, trasmissioni e motori contano, ci mancherebbe. Ma la precisione di un robot cartesiano, dopo il primo anno, dipende da cose molto meno glamour: livellamento verificato, lubrificazione fatta nei tempi, catene portacavi ispezionate, sensori puliti dalla polvere di cartone che in un fine linea non manca mai. La polvere, anzi, è un indicatore onesto: dove si accumula, lì nessuno passa da un pezzo.
+
+Mi piace quando il piano di manutenzione sta in una pagina e usa parole che in reparto significano qualcosa. Controllare, pulire, ingrassare, verificare il gioco: verbi, non sigle. E mi piace quando i ricambi critici sono commerciali e reperibili, perché una cella ferma in attesa di un componente speciale è un costo che nessuno aveva messo nel preventivo, ma che qualcuno pagherà.
+
+Alla fine, il giudizio su un pallettizzatore automatico lo do con tre domande. I pallet completi per turno, cambi formato inclusi, sono quelli promessi? Il cambio pallet e le baie lasciano respirare la linea o la strozzano a ogni ciclo? E chi mantiene la cella riesce a raggiungerla, capirla e rimetterla in marcia senza dipendere da una sola persona? Se le risposte sono sì, la macchina sta facendo il suo lavoro. Il resto, brochure compresa, viene dopo.
+
+— Andrea Milan
